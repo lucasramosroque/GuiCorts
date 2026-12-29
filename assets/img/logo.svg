@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="40" viewBox="0 0 176 40" role="img" aria-label="Gui Cort's Barber Shop">
+  <!-- Logo tipográfico provisório. Para trocar pelo logo oficial, substitua este arquivo (mesmo nome) ou altere o src nas páginas. -->
+  <defs>
+    <clipPath id="p"><rect x="2" y="4" width="9" height="32" rx="4.5"/></clipPath>
+  </defs>
+  <g clip-path="url(#p)">
+    <rect x="2" y="4" width="9" height="32" fill="#f3ede5"/>
+    <g fill="#b8322a"><path d="M-6 10 14 0v5L-6 15z"/><path d="M-6 22 14 12v5L-6 27z"/><path d="M-6 34 14 24v5L-6 39z"/></g>
+    <g fill="#2d5fa0"><path d="M-6 16 14 6v3L-6 19z"/><path d="M-6 28 14 18v3L-6 31z"/></g>
+  </g>
+  <rect x="2" y="4" width="9" height="32" rx="4.5" fill="none" stroke="#d99a5c" stroke-width="1.2"/>
+  <text x="20" y="25" font-family="Bahnschrift Condensed, Bahnschrift, Arial Narrow, sans-serif" font-weight="700" font-size="25" letter-spacing=".5" fill="#f3ede5">GUI CORT'S</text>
+  <text x="21" y="37" font-family="Didot, Bodoni MT, Georgia, serif" font-style="italic" font-size="11" letter-spacing="1.6" fill="#d99a5c">Barber Shop</text>
+</svg>

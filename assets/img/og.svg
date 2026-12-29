@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Fonte da imagem Open Graph (og.png é gerada a partir deste arquivo). -->
+  <defs>
+    <radialGradient id="g" cx=".85" cy="0" r="1"><stop offset="0" stop-color="#d99a5c" stop-opacity=".22"/><stop offset=".6" stop-color="#d99a5c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6ea"/><stop offset="1" stop-color="#d99a5c"/></linearGradient>
+    <pattern id="pole" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="10" height="40" fill="#b8322a"/><rect x="10" width="10" height="40" fill="#f3ede5"/><rect x="20" width="10" height="40" fill="#2d5fa0"/><rect x="30" width="10" height="40" fill="#f3ede5"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f0e0d"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect y="606" width="1200" height="24" fill="url(#pole)"/>
+  <text x="90" y="150" font-family="Segoe UI, sans-serif" font-weight="600" font-size="26" letter-spacing="7" fill="#d99a5c">BARBEARIA · SÃO JOSÉ DO RIO PRETO</text>
+  <text x="84" y="350" font-family="Bahnschrift Condensed, Bahnschrift, Arial Narrow, sans-serif" font-weight="700" font-size="220" fill="url(#t)">GUI CORT'S</text>
+  <text x="92" y="440" font-family="Didot, Bodoni MT, Georgia, serif" font-style="italic" font-size="78" fill="#d99a5c">Barber Shop</text>
+  <text x="92" y="530" font-family="Segoe UI, sans-serif" font-size="30" fill="#b9afa3">Av. Danilo Galeazzi, 2072 · Jardim Seyon · Agende pelo AppBarber</text>
+</svg>

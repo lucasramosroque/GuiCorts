@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f0e0d"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#d99a5c" stroke-width="3"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Bahnschrift, Arial Narrow, sans-serif" font-weight="700" font-size="36" fill="#d99a5c">GC</text>
+  <rect x="12" y="50" width="40" height="4" rx="2" fill="#b8322a"/>
+</svg>
